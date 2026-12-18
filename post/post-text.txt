@@ -1,0 +1,13 @@
+1,000 users. The same long instructions. You pay for them 1,000 times.
+
+There is a simple fix: let the model keep a saved copy of the part that never changes.
+
+In the slides:
+→ the problem
+→ the answer
+→ one trap that quietly breaks it
+→ the result in numbers
+
+Small change, big saving.
+
+#AI #LLM #PromptCaching #SoftwareEngineering
