@@ -47,6 +47,15 @@ call  seconds  normal input  written to cache  read from cache  output
 
 ## Run it yourself
 
+**The easy way, one command:**
+
+```
+./run.sh             # with caching
+./run.sh --no-cache  # without, to compare
+```
+
+It starts what is needed, runs the demo and cleans up. The steps below do the same by hand.
+
 1. Get an Amazon Bedrock API key.
 2. Put it in a file **outside** this project, `~/.config/ai-demos/bedrock.env`:
 
